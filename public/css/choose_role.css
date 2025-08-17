@@ -1,0 +1,24 @@
+.choose_role {
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* Space between options */
+    font-family: Arial, sans-serif;
+}
+
+.choose_role .title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 6px; /* Space between radio and text */
+    cursor: pointer;
+}
+
+.radio-option input[type="radio"] {
+    accent-color: #007bff; /* Blue color for modern browsers */
+    transform: scale(1.2); /* Make the radio slightly bigger */
+    cursor: pointer;
+}
